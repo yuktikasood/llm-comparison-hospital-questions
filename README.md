@@ -27,15 +27,19 @@ CEO-readiness.
 3. Outdated information.
 4. Biased recommendations.
 5. Overconfident answers without evidence.
-## What I learned
-[Two or three lines in your own words.]
+
 ## Files
 - `Day1_LLM_Comparison_Report.docx` - one-page report
 - `LLM_Comparison_Scores.xlsx` - score sheet
-- `screenshots/`
 - the three AI answers
 ## Skills shown
 AI output evaluation | Hallucination detection | Multi-LLM comparison | CLO01
 ## AI use
 The answers come from Claude, ChatGPT and Gemini. The scores, checks and
 conclusions are my own.
+## Screenshots
+<img width="1070" height="821" alt="Screenshot 2026-12-09 at 9 41 52 AM" src="https://github.com/user-attachments/assets/50a57fa4-fe4e-401a-bef6-3f82b96ceb14" />
+<img width="471" height="649" alt="Screenshot 2026-12-09 at 9 42 25 AM" src="https://github.com/user-attachments/assets/7a1a8fe7-d342-42a9-809d-3427e48e164d" />
+<img width="710" height="804" alt="Screenshot 2026-12-09 at 9 42 40 AM" src="https://github.com/user-attachments/assets/81205184-2c5a-4d37-8c9d-71f10157ba82" />
+<img width="634" height="383" alt="Screenshot 2026-12-09 at 9 43 19 AM" src="https://github.com/user-attachments/assets/3286f01a-1507-40e4-bac0-83ef360c09a6" />
+
