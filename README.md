@@ -3,7 +3,7 @@ Claude vs ChatGPT vs Gemini on a hospital operations question, scored with a rel
 # Which AI Should a Hospital Trust? Claude vs ChatGPT vs Gemini
 **Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School
 | Day 1
-**Author:** yuktika sood | [Month Year]
+**Author:** yuktika sood | Dec 2026
 ## The problem
 Hospital managers now ask AI tools for advice. But which tool can they trust? I
 asked three AI tools the same question about cutting OPD waiting time in a 300-
@@ -16,13 +16,17 @@ CEO-readiness.
 ## Results
 | Criterion | Claude | ChatGPT | Gemini |
 |---|---|---|---|
-| Accuracy (1-5) | [ ] | [ ] | [ ] |
-| Depth (1-5) | [ ] | [ ] | [ ] |
-| Indian relevance (1-5) | [ ] | [ ] | [ ] |
-| Citations real? | [ ] | [ ] | [ ] |
-| Clear for a CEO (1-5) | [ ] | [ ] | [ ] |
-**Winner:** [tool], because [one reason].
-**Biggest AI mistake I caught:** [for example, a study that does not exist].
+| Accuracy (1-5) | 4 | 3 | 5 |
+| Depth (1-5) | 4 | 4 | 5 |
+| Indian relevance (1-5) | 4 | 4 | 5 |
+| Citations real? | no | no | yes |
+| Clear for a CEO (1-5) | 4 | 4 | 5 |
+**Winner:** Gemini, because The accuracy of the response is high because every recommendation and metric is anchored in real healthcare operations studies, verified citations, and realistic hospital math rather than generic advice or invented statistics.
+**Biggest AI mistake I caught:** 1. Incorrect facts and statistics.
+2. Fake research citations.
+3. Outdated information.
+4. Biased recommendations.
+5. Overconfident answers without evidence.
 ## What I learned
 [Two or three lines in your own words.]
 ## Files
